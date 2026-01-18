@@ -1,0 +1,34 @@
+# Voice Memo to Doc - Configuration Template
+
+## Environment Variables
+
+Add these to your Xcode scheme (Product → Scheme → Edit Scheme → Run → Arguments → Environment Variables):
+
+OPENAI_API_KEY=your_openai_api_key_here
+OPENAI_ORGANIZATION=your_org_id_here (optional)
+OPENAI_PROJECT=your_project_id_here (optional)
+
+## Google OAuth Client ID
+
+In GoogleDocsService.swift, replace:
+- YOUR_GOOGLE_CLIENT_ID with your actual Google OAuth client ID
+
+## URL Schemes
+
+In Info.plist or Xcode project settings, add URL scheme:
+- com.googleusercontent.apps.YOUR_REVERSED_CLIENT_ID
+
+The reversed client ID is the part before .apps.googleusercontent.com in your Google credentials.
+
+## App Groups (Optional)
+
+If you want to share data between the main app and share extension:
+1. Enable App Groups capability
+2. Create group: group.com.yourcompany.voicememotodoc
+3. Update code to use: UserDefaults(suiteName: "group.com.yourcompany.voicememotodoc")
+
+## Files to Add to Xcode
+
+1. Add credentials.json from Google Cloud Console to the VoiceMemoToDoc target
+2. Ensure all Swift files are added to appropriate targets
+3. Link MainInterface.storyboard to the share extension target
