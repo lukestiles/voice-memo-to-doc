@@ -1,0 +1,8 @@
+I have an iOS share extension implementation for Voice Memos that transcribes audio and creates Google Docs. The Swift code is in the ios/ directory on branch claude/ios-voice-memo-share-target-T4nyi.
+
+Help me create the Xcode project that ties all these files together:
+- Main app target (VoiceMemoToDoc) with AppDelegate.swift, SceneDelegate.swift, ContentView.swift
+- Share extension target (VoiceMemoShareExtension) with ShareViewController.swift
+- Shared files for both targets: OpenAIService.swift, GoogleDocsService.swift, Config.swift
+
+The complete setup instructions are in ios/README.md. I need assistance with [REPLACE: creating the Xcode project / fixing build errors / testing / etc].
